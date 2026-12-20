@@ -1,0 +1,1210 @@
+[
+    {
+        "id": "f6f2187d.f17ca8",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "3955466e9c8230f6",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "mosquitto",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ae32a1f172e97c30",
+        "type": "postgreSQLConfig",
+        "name": "",
+        "host": "postgres",
+        "hostFieldType": "str",
+        "port": 5432,
+        "portFieldType": "num",
+        "database": "smarthome",
+        "databaseFieldType": "str",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "userFieldType": "cred",
+        "userEnv": "",
+        "passwordFieldType": "cred",
+        "passwordEnv": ""
+    },
+    {
+        "id": "3781e73fee5e777a",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "68c8eb78400787c7",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "d31733f8098ac2d1",
+        "type": "ui-page",
+        "name": "maison",
+        "ui": "3781e73fee5e777a",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "68c8eb78400787c7",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "461db850ae744cc6",
+        "type": "ui-group",
+        "name": "État de la maison",
+        "page": "d31733f8098ac2d1",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "bdcf16e757f17901",
+        "type": "ui-group",
+        "name": "Commandes",
+        "page": "d31733f8098ac2d1",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "c34ac881e804ca46",
+        "type": "ui-group",
+        "name": "Journal des événements",
+        "page": "d31733f8098ac2d1",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "af36197db7ce459d",
+        "type": "postgreSQLConfig",
+        "name": "",
+        "host": "postgres",
+        "hostFieldType": "str",
+        "port": 5432,
+        "portFieldType": "num",
+        "database": "smarthome",
+        "databaseFieldType": "str",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "userFieldType": "env",
+        "userEnv": "POSTGRES_USER",
+        "passwordFieldType": "env",
+        "passwordEnv": "POSTGRES_PASSWORD"
+    },
+    {
+        "id": "2617a4a57d1b6eb1",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-postgresql": "0.16.2",
+            "@flowfuse/node-red-dashboard": "1.38.0"
+        }
+    },
+    {
+        "id": "f1138665e384609e",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "Mesures nettoyées",
+        "topic": "home/+/telemetry",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 230,
+        "y": 40,
+        "wires": [
+            [
+                "6c103e3bfa319b7e",
+                "3eaf01a94ad4c3dd"
+            ]
+        ]
+    },
+    {
+        "id": "6c103e3bfa319b7e",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 20,
+        "wires": []
+    },
+    {
+        "id": "3eaf01a94ad4c3dd",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Préparer la mesure",
+        "func": "// le message reçu est un objet JSON : device_id, ts et une valeur\nconst d = msg.payload;\nlet metric, value;\n\n// on repère la grandeur mesurée\nif (\"temperature\" in d) { metric = \"temperature\"; value = d.temperature; }\nelse if (\"motion\" in d) { metric = \"motion\"; value = d.motion; }\nelse if (\"open\" in d) { metric = \"open\"; value = d.open; }\nelse { return null; }   // message inconnu : on l'ignore\n\n// paramètres de la requête SQL (la colonne value est de type TEXT)\nmsg.params = [d.device_id, d.ts, metric, String(value)];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 60,
+        "wires": [
+            [
+                "80921ec3e1648209"
+            ]
+        ]
+    },
+    {
+        "id": "80921ec3e1648209",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Enregistrer la mesure",
+        "query": "INSERT INTO measurements (device_id, ts, metric, value)\nVALUES ($1, $2, $3, $4);",
+        "postgreSQLConfig": "af36197db7ce459d",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 700,
+        "y": 20,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "54087a56ef26a018",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "États des actionneurs",
+        "topic": "home/+/state",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 180,
+        "y": 100,
+        "wires": [
+            [
+                "406e1a7cf323cd12"
+            ]
+        ]
+    },
+    {
+        "id": "406e1a7cf323cd12",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Préparer l'état",
+        "func": "// état renvoyé par un actionneur : device_id, ts et power (ON ou OFF)\nconst d = msg.payload;\nif (!d.device_id || !d.power) { return null; }   // message incomplet : ignoré\n\nglobal.set(\"state_\" + d.device_id, d.power);   // on retient l'état réel de chaque actionneur\n\nmsg.params = [d.device_id, d.ts, d.power];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 120,
+        "wires": [
+            [
+                "789d27b94695c905"
+            ]
+        ]
+    },
+    {
+        "id": "789d27b94695c905",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Enregistrer l'état",
+        "query": "INSERT INTO device_states (device_id, ts, power)\nVALUES ($1, $2, $3);",
+        "postgreSQLConfig": "ae32a1f172e97c30",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 620,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ea48fc49d7b7b22d",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "Mode de la maison",
+        "topic": "home/system/mode",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 180,
+        "wires": [
+            [
+                "23aa68a5ebc4d6a2"
+            ]
+        ]
+    },
+    {
+        "id": "23aa68a5ebc4d6a2",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Enregistrer le mode",
+        "func": "// le message contient {\"mode\": \"home\"} (présence) ou {\"mode\": \"away\"} (absence)\nconst mode = msg.payload.mode;\nif (mode !== \"home\" && mode !== \"away\") { return null; }   // valeur inconnue : ignorée\n\n// on garde le mode en mémoire pour les scénarios\nglobal.set(\"mode\", mode);\n\n// ligne à écrire dans le journal des événements\nmsg.params = [\"mode\", mode === \"away\" ? \"Mode absence activé\" : \"Mode présence activé\"];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 160,
+        "wires": [
+            [
+                "4df9e57f81f66a35"
+            ]
+        ]
+    },
+    {
+        "id": "4df9e57f81f66a35",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Journal des événements",
+        "query": "INSERT INTO events (type, details)\nVALUES ($1, $2);",
+        "postgreSQLConfig": "ae32a1f172e97c30",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 730,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "869fff7507d46e4b",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "Mouvement salon",
+        "topic": "home/motion-salon/telemetry",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 240,
+        "wires": [
+            [
+                "271cd0129aa2d7c5"
+            ]
+        ]
+    },
+    {
+        "id": "271cd0129aa2d7c5",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Scénario 1",
+        "func": "// Scénario 1 : mouvement en mode présence -> la lampe du salon s'allume\nconst mode = global.get(\"mode\") || \"home\";        // par défaut : présence\nconst lampe = global.get(\"state_light-salon\");    // dernier état renvoyé par la lampe\n\nif (msg.payload.motion !== true) { return null; } // pas de mouvement : rien à faire\nif (mode !== \"home\") { return null; }             // mode absence : ce scénario ne s'applique pas\nif (lampe === \"ON\") { return null; }              // lampe déjà allumée\n\n// sortie 1 : la commande envoyée à la lampe\nconst commande = { topic: \"home/light-salon/cmd\", payload: { command: \"ON\" } };\n\n// sortie 2 : enregistrement de la commande et de l'événement\nconst base = { params: [\n    \"light-salon\", \"ON\",\n    \"scenario\", \"Scénario 1 : mouvement détecté en mode présence, lampe allumée\"\n] };\n\nreturn [commande, base];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 220,
+        "wires": [
+            [
+                "7d883eb8321e615c"
+            ],
+            [
+                "bd27ea5c23e6e596"
+            ]
+        ]
+    },
+    {
+        "id": "7d883eb8321e615c",
+        "type": "mqtt out",
+        "z": "f6f2187d.f17ca8",
+        "name": "Commande lampe",
+        "topic": "",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "3955466e9c8230f6",
+        "x": 610,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "bd27ea5c23e6e596",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Enregistrer le scénario",
+        "query": "WITH c AS (\n  INSERT INTO commands (device_id, command, source)\n  VALUES ($1, $2, 'automation')\n)\nINSERT INTO events (type, details) VALUES ($3, $4);",
+        "postgreSQLConfig": "ae32a1f172e97c30",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 620,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4a13937bc0cd877b",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "Porte entrée",
+        "topic": "home/door-entree/telemetry",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 340,
+        "wires": [
+            [
+                "c9526d74133598da"
+            ]
+        ]
+    },
+    {
+        "id": "c9526d74133598da",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Scénario 2",
+        "func": "// Scénario 2 : porte qui S'OUVRE en mode absence -> alerte d'intrusion\nconst mode = global.get(\"mode\") || \"home\";      // par défaut : présence\nconst avant = global.get(\"door_open\");          // état précédent de la porte\nglobal.set(\"door_open\", msg.payload.open);      // on retient l'état actuel\n\nif (msg.payload.open !== true) { return null; } // porte fermée : rien à faire\nif (avant === true) { return null; }            // déjà ouverte : pas de nouvelle alerte\nif (mode !== \"away\") { return null; }           // mode présence : pas d'alerte\n\n// sortie 1 : l'alerte publiée sur le broker\nconst alerte = {\n    topic: \"home/alerts\",\n    payload: {\n        device_id: \"door-entree\",\n        ts: new Date().toISOString(),\n        type: \"intrusion\",\n        message: \"Porte d'entrée ouverte en mode absence\"\n    }\n};\n\n// sortie 2 : enregistrement dans le journal des événements\nconst base = {\n    params: [\n        \"alerte\",\n        \"Scénario 2 : porte ouverte en mode absence, alerte d'intrusion\"\n    ]\n};\n\nreturn [alerte, base];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 360,
+        "wires": [
+            [
+                "d98192ba17c41c8f"
+            ],
+            [
+                "163a31a09b46c04e"
+            ]
+        ]
+    },
+    {
+        "id": "d98192ba17c41c8f",
+        "type": "mqtt out",
+        "z": "f6f2187d.f17ca8",
+        "name": "Publier l'alerte",
+        "topic": "",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "3955466e9c8230f6",
+        "x": 660,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "163a31a09b46c04e",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Enregistrer l'alerte",
+        "query": "INSERT INTO events (type, details)\nVALUES ($1, $2);",
+        "postgreSQLConfig": "ae32a1f172e97c30",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 670,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "643f14e076da81db",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "États (dashboard)",
+        "topic": "home/+/state",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 420,
+        "wires": [
+            [
+                "c870362e89be078c"
+            ]
+        ]
+    },
+    {
+        "id": "eaf0410449778dba",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "Mesures (dashboard)",
+        "topic": "home/+/telemetry",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 540,
+        "wires": [
+            [
+                "c870362e89be078c"
+            ]
+        ]
+    },
+    {
+        "id": "c870362e89be078c",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Préparer l'affichage",
+        "func": "// une sortie par équipement affiché\nconst t = msg.topic;\nconst d = msg.payload;\nconst out = [null, null, null, null, null];\n\nif (t === \"home/light-salon/state\")\n    out[0] = { payload: d.power === \"ON\" ? \"Allumée\" : \"Éteinte\" };\nelse if (t === \"home/heater-salon/state\")\n    out[1] = { payload: d.power === \"ON\" ? \"Allumé\" : \"Éteint\" };\nelse if (t === \"home/temp-salon/telemetry\")\n    out[2] = { payload: d.temperature + \" °C\" };\nelse if (t === \"home/motion-salon/telemetry\")\n    out[3] = { payload: d.motion ? \"Mouvement détecté\" : \"Aucun mouvement\" };\nelse if (t === \"home/door-entree/telemetry\")\n    out[4] = { payload: d.open ? \"Ouverte\" : \"Fermée\" };\n\nreturn out;",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 520,
+        "wires": [
+            [
+                "dbc98e92246a6dfa"
+            ],
+            [
+                "3a7e1c114b595c4a"
+            ],
+            [
+                "7f8496c729136bd7"
+            ],
+            [
+                "e25161f0bf33d969"
+            ],
+            [
+                "18b7132f35389ee4"
+            ]
+        ]
+    },
+    {
+        "id": "dbc98e92246a6dfa",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "group": "461db850ae744cc6",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Lampe du salon",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 660,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "3a7e1c114b595c4a",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "group": "461db850ae744cc6",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Chauffage du salon",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 670,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "7f8496c729136bd7",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "group": "461db850ae744cc6",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Température du salon",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 680,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "e25161f0bf33d969",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "group": "461db850ae744cc6",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Mouvement",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 650,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "18b7132f35389ee4",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "group": "461db850ae744cc6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Porte d'entrée",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 660,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "ace0097d99cb0dd5",
+        "type": "ui-button",
+        "z": "f6f2187d.f17ca8",
+        "group": "bdcf16e757f17901",
+        "name": "",
+        "label": "Allumer la lampe",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"command\":\"ON\"}",
+        "payloadType": "json",
+        "topic": "home/light-salon/cmd",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 150,
+        "y": 660,
+        "wires": [
+            [
+                "a306ed09a2162fc4"
+            ]
+        ]
+    },
+    {
+        "id": "2f4df9712614ed06",
+        "type": "ui-button",
+        "z": "f6f2187d.f17ca8",
+        "group": "bdcf16e757f17901",
+        "name": "",
+        "label": "Éteindre le chauffage",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"command\":\"OFF\"}",
+        "payloadType": "json",
+        "topic": "home/heater-salon/cmd",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 160,
+        "y": 780,
+        "wires": [
+            [
+                "a306ed09a2162fc4"
+            ]
+        ]
+    },
+    {
+        "id": "9c0ba42068138c33",
+        "type": "ui-button",
+        "z": "f6f2187d.f17ca8",
+        "group": "bdcf16e757f17901",
+        "name": "",
+        "label": "Allumer le chauffage",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"command\":\"ON\"}",
+        "payloadType": "json",
+        "topic": "home/heater-salon/cmd",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 160,
+        "y": 740,
+        "wires": [
+            [
+                "a306ed09a2162fc4"
+            ]
+        ]
+    },
+    {
+        "id": "0c312c77eb42f695",
+        "type": "ui-button",
+        "z": "f6f2187d.f17ca8",
+        "group": "bdcf16e757f17901",
+        "name": "",
+        "label": "Éteindre la lampe",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"command\":\"OFF\"}",
+        "payloadType": "json",
+        "topic": "home/light-salon/cmd",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 150,
+        "y": 700,
+        "wires": [
+            [
+                "a306ed09a2162fc4"
+            ]
+        ]
+    },
+    {
+        "id": "a306ed09a2162fc4",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Préparer la commande",
+        "func": "// msg.topic = home/<équipement>/cmd  et  msg.payload = {\"command\":\"ON\"}\nconst device = msg.topic.split(\"/\")[1];\nconst base = { params: [device, msg.payload.command] };\nreturn [msg, base];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 720,
+        "wires": [
+            [
+                "6f99d44f4da4eeb6"
+            ],
+            [
+                "8244cee77084f45c"
+            ]
+        ]
+    },
+    {
+        "id": "6f99d44f4da4eeb6",
+        "type": "mqtt out",
+        "z": "f6f2187d.f17ca8",
+        "name": "Envoyer la commande",
+        "topic": "",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "3955466e9c8230f6",
+        "x": 740,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "8244cee77084f45c",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Enregistrer la commande",
+        "query": "INSERT INTO commands (device_id, command, source)\nVALUES ($1, $2, 'dashboard');",
+        "postgreSQLConfig": "ae32a1f172e97c30",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 750,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2252fddce9732f89",
+        "type": "ui-button",
+        "z": "f6f2187d.f17ca8",
+        "group": "bdcf16e757f17901",
+        "name": "",
+        "label": "Mode présence",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"mode\":\"home\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 200,
+        "y": 840,
+        "wires": [
+            [
+                "c097de56ba9b852a"
+            ]
+        ]
+    },
+    {
+        "id": "813dd59bfd26cf4c",
+        "type": "ui-button",
+        "z": "f6f2187d.f17ca8",
+        "group": "bdcf16e757f17901",
+        "name": "",
+        "label": "Mode absence",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"mode\":\"away\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 200,
+        "y": 880,
+        "wires": [
+            [
+                "c097de56ba9b852a"
+            ]
+        ]
+    },
+    {
+        "id": "c097de56ba9b852a",
+        "type": "mqtt out",
+        "z": "f6f2187d.f17ca8",
+        "name": "Changer le mode",
+        "topic": "home/system/mode",
+        "qos": "1",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "3955466e9c8230f6",
+        "x": 450,
+        "y": 860,
+        "wires": []
+    },
+    {
+        "id": "c7248be38c75b4cb",
+        "type": "mqtt in",
+        "z": "f6f2187d.f17ca8",
+        "name": "Mode (dashboard)",
+        "topic": "home/system/mode",
+        "qos": "1",
+        "datatype": "json",
+        "broker": "3955466e9c8230f6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 250,
+        "y": 940,
+        "wires": [
+            [
+                "fdbaed5936c0cecf"
+            ]
+        ]
+    },
+    {
+        "id": "fdbaed5936c0cecf",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Texte du mode",
+        "func": "msg.payload = msg.payload.mode === \"away\" ? \"Absence\" : \"Présence\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 940,
+        "wires": [
+            [
+                "0ecf42755526b6ae"
+            ]
+        ]
+    },
+    {
+        "id": "0ecf42755526b6ae",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "group": "461db850ae744cc6",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "mode de la maison",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 810,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "3d10575529135c9c",
+        "type": "inject",
+        "z": "f6f2187d.f17ca8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 1000,
+        "wires": [
+            [
+                "261b87aaa278a35b"
+            ]
+        ]
+    },
+    {
+        "id": "261b87aaa278a35b",
+        "type": "postgresql",
+        "z": "f6f2187d.f17ca8",
+        "name": "Lire le journal",
+        "query": "SELECT to_char(ts, 'DD/MM HH24:MI:SS') AS date, type, details\nFROM events ORDER BY id DESC LIMIT 15;",
+        "postgreSQLConfig": "ae32a1f172e97c30",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 380,
+        "y": 1060,
+        "wires": [
+            [
+                "848b82be040cc245"
+            ]
+        ]
+    },
+    {
+        "id": "848b82be040cc245",
+        "type": "ui-table",
+        "z": "f6f2187d.f17ca8",
+        "group": "c34ac881e804ca46",
+        "name": "",
+        "label": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 650,
+        "y": 1020,
+        "wires": [
+            []
+        ]
+    }
+]

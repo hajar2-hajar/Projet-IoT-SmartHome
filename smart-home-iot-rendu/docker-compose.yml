@@ -1,0 +1,101 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: iot-mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - mosquitto_data:/mosquitto/data
+    restart: unless-stopped
+
+  light-salon:
+    build: ./simulator
+    command: python actuator.py
+    env_file: .env
+    environment:
+      DEVICE_ID: light-salon
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  heater-salon:
+    build: ./simulator
+    command: python actuator.py
+    env_file: .env
+    environment:
+      DEVICE_ID: heater-salon
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  temp-salon:
+    build: ./simulator
+    command: python sensor.py
+    env_file: .env
+    environment:
+      DEVICE_ID: temp-salon
+      SENSOR_TYPE: temperature
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  motion-salon:
+    build: ./simulator
+    command: python sensor.py
+    env_file: .env
+    environment:
+      DEVICE_ID: motion-salon
+      SENSOR_TYPE: motion
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  door-entree:
+    build: ./simulator
+    command: python sensor.py
+    env_file: .env
+    environment:
+      DEVICE_ID: door-entree
+      SENSOR_TYPE: door
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  gateway:
+    build: ./gateway
+    command: python gateway.py
+    env_file: .env
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16
+    container_name: iot-postgres
+    env_file: .env
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+  nodered:
+    build: ./nodered
+    container_name: iot-nodered
+    env_file: .env
+    ports:
+      - "1880:1880"
+    volumes:
+      - nodered_data:/data
+      - ./nodered/settings.js:/data/settings.js:ro
+    depends_on:
+      - mosquitto
+      - postgres
+    restart: unless-stopped
+
+volumes:
+  mosquitto_data:
+  pg_data:
+  nodered_data:
